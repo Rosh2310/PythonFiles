@@ -1,0 +1,29 @@
+# Define a Node class for the tree
+class Node:
+    def __init__(self, data):
+        self.data = data      # Store the value of the node
+        self.left = None      # Left child
+        self.right = None     # Right child
+
+# Create a simple tree
+#         1
+#        / \
+#       2   3
+#      / \
+#     4   5
+
+root = Node(1)          # Root node
+root.left = Node(2)     # Left child of root
+root.right = Node(3)    # Right child of root
+root.left.left = Node(4)    # Left child of node 2
+root.left.right = Node(5)   # Right child of node 2
+
+# Function to traverse the tree in pre-order (Root -> Left -> Right)
+def pre_order(node):
+    if node:
+        print(node.data, end=" ")  # Visit the root
+        pre_order(node.left)       # Traverse left subtree
+        pre_order(node.right)      # Traverse right subtree
+
+print("Pre-order traversal of the tree:")
+pre_order(root)
