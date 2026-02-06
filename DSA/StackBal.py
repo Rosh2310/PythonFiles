@@ -1,5 +1,5 @@
 def is_balanced(expr):  
-    # Initialize an empty stack to keep track of opening brackets
+    # Initialize an empty stack to keep track of opening brackets hhhhhh
     stack = []
 
     # Loop through each character in the expression
